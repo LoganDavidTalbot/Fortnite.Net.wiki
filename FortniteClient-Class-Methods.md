@@ -1,3 +1,4 @@
+This class is used as an access point for you to call Fortnite Tracker API. You can set the Fortnite Tracker API Key and also get an Epic user's profile for XBOx, PC, PSN platforms.
 # Create Class
 ## With Api Key
 ``` 
