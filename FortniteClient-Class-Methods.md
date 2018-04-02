@@ -8,8 +8,9 @@ Profile profile = new FortniteClient("**API KEY**");
 Profile profile = new FortniteClient();
 ```
 # Set API Key
+```
 profile.ApiKey = **API KEY**
-
+```
 # Get a Player's Fornite Profile
 ```
 profile.GetProfile("pc", "loglt");
