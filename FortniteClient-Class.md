@@ -2,29 +2,29 @@ This class is used as an access point for you to call Fortnite Tracker API. You 
 # Create Class
 ## With Api Key
 ``` 
-Profile profile = new FortniteClient("**API KEY**"); 
+FortniteClient client = new FortniteClient("**API KEY**"); 
 ```
 ## With ApiKey
 ```
-Profile profile = new FortniteClient();
+FortniteClient client = new FortniteClient();
 ```
 # Set API Key
 ```
-profile.ApiKey = **API KEY**
+client.ApiKey = **API KEY**
 ```
 # Get a Player's Fornite Profile
 ```
-profile.GetProfile("pc", "loglt");
+Profile profile = client.GetProfile("pc", "loglt");
 ```
 ### On PC
 ```
-profile.GetPcProfile("loglt");
+Profile profile = client.GetPcProfile("loglt");
 ```
 ### On Xbox Live
 ```
-profile.GetXblProfile("loglt");
+Profile profile = client.GetXblProfile("loglt");
 ```
 ### On PSN
 ```
-profile.GetPsnProfile("loglt");
+Profile profile = client.GetPsnProfile("loglt");
 ```
