@@ -15,15 +15,15 @@ profile.ApiKey = **API KEY**
 ```
 profile.GetProfile("pc", "loglt");
 ```
-## On PC
+### On PC
 ```
 profile.GetPcProfile("loglt");
 ```
-## On Xbox Live
+### On Xbox Live
 ```
 profile.GetXblProfile("loglt");
 ```
-## On PSN
+### On PSN
 ```
 profile.GetPsnProfile("loglt");
 ```
