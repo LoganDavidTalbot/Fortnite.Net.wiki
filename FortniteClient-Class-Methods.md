@@ -1,14 +1,14 @@
 # Create Class
-## With ApiKey
+## With Api Key
 ``` 
-Profile profile = new FortniteClient("e8d674c2-b990-47e9-82ee-6156cb5a69e8"); 
+Profile profile = new FortniteClient("**API KEY**"); 
 ```
 ## With ApiKey
 ```
 Profile profile = new FortniteClient();
 ```
-# Add Token
-profile.ApiKey
+# Set API Key
+profile.ApiKey = **API KEY**
 
 # Get a Player's Fornite Profile
 ```
